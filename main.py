@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 import discord
 from discord.ext import commands
 from pystyle import Colors, Colorate
+from keep_alive import keep_alive
 
 # --- Load env ---
 load_dotenv()
@@ -359,4 +360,6 @@ async def get_server_invite(ctx, server_id: int):
 
 
 # --- Run bot ---
+keep_alive()
 bot.run(DISCORD_TOKEN)
+
